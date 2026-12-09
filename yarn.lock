@@ -10666,7 +10666,7 @@ tar@^2.0.0:
     fstream "^1.0.2"
     inherits "2"
 
-tar@^4, tar@^4.0.0, tar@^4.0.2:
+tar@^4, tar@^4.0.2:
   version "4.4.19"
   resolved "https://registry.yarnpkg.com/tar/-/tar-4.4.19.tgz#2e4d7263df26f2b914dee10c825ab132123742f3"
   integrity sha512-a20gEsvHnWe0ygBY8JbxoM4w3SJdhc7ZAuxkLqh+nvNQN2IOt0B5lLgM490X5Hl8FF0dl0tOf2ewFYAlIFgzVA==
@@ -10678,6 +10678,11 @@ tar@^4, tar@^4.0.0, tar@^4.0.2:
     mkdirp "^0.5.5"
     safe-buffer "^5.2.1"
     yallist "^3.1.1"
+
+tar@^8.0.0:
+  version "8.1.6"
+  resolved "https://registry.yarnpkg.com/tar/-/tar-8.1.6.tgz#0a1697dbaf9b6b9c1cc945ae80b5abdd3e1ba7fe"
+  integrity sha512-OVLuLW96E2xmF6Ch6ej2wp8l0weK3i/fqilEyzsk59B3lCIOEXo4UvM4nTJ/Im2n9f+7MnJTzDY3BItdNkt/+Q==
 
 tasklist@^3.1.0:
   version "3.1.1"
